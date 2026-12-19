@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101114">
+<title>도도 (DODO)의 자기소개</title>
+<style>
+:root{color-scheme:dark;--bg:#101114;--text:#f7f7f8;--soft:#b9bac3;--line:#ffffff25;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;scroll-behavior:smooth;scroll-padding-top:64px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #c8bbff;outline-offset:4px}
+header{position:sticky;top:0;z-index:5;background:#101114ed;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,38px);min-height:60px}.brand{font-weight:800;white-space:nowrap;letter-spacing:-.045em}.brand::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#c8bbff;margin-right:9px;vertical-align:2px}nav{display:flex;gap:clamp(12px,2.3vw,29px);font-size:.82rem;color:var(--soft);white-space:nowrap}nav a:hover,nav a[aria-current]{color:#fff}.pill{border:1px solid var(--line);border-radius:100px;padding:8px 14px;color:var(--text);background:#ffffff0a;white-space:nowrap;font-size:.8rem;font-weight:700}.pill:hover{background:#ffffff1c}
+main{max-width:1100px;margin:auto;padding:16px clamp(12px,3vw,28px) 0}.chapter{--accent:#d5c5ff;--glow:#29233f;position:relative;isolation:isolate;display:grid;place-items:center;min-height:76vh;min-height:76svh;margin-bottom:12px;overflow:hidden;border:1px solid var(--line);border-radius:clamp(20px,3vw,32px);background:radial-gradient(ellipse at 50% 62%,var(--glow),#141519 72%);text-align:center;padding:82px 32px 90px}.chapter:first-child{min-height:calc(100svh - 90px)}#likes{--accent:#bdeed8;--glow:#17352e}#skills{--accent:#ffc8ac;--glow:#3a2924}#wants{--accent:#bfd8ff;--glow:#1d3049}.chapter::before{content:'';position:absolute;z-index:-1;inset:0;background:repeating-radial-gradient(ellipse at 50% 65%,transparent 0 85px,#ffffff0a 86px,transparent 87px 118px);mask-image:linear-gradient(transparent 5%,#000 85%);pointer-events:none}
+.index,.tag{position:absolute;top:clamp(18px,3vw,32px);font-size:.7rem;letter-spacing:.15em;color:var(--soft);font-variant-numeric:tabular-nums}.index{left:clamp(18px,3vw,32px)}.tag{right:clamp(18px,3vw,32px)}.body{width:min(100%,800px);min-width:0}.label{margin:0 0 16px;font-size:.84rem;font-weight:800;letter-spacing:.12em;color:var(--accent)}.headline{margin:0;font-size:clamp(2.25rem,8.5vw,6.15rem);line-height:1.07;font-weight:850;letter-spacing:-.075em;overflow-wrap:anywhere;word-break:keep-all;text-wrap:balance;transform:scale(var(--zoom,1));transform-origin:center}.note{color:var(--soft);margin:25px auto 0;max-width:36ch;line-height:1.7;font-size:clamp(.95rem,2vw,1.12rem);overflow-wrap:anywhere;word-break:keep-all}.next{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);border-radius:100px;padding:8px 13px;white-space:nowrap;color:var(--soft);font-size:.78rem}.next:hover{color:#fff;background:#ffffff14}footer{max-width:1100px;margin:auto;padding:16px clamp(22px,4vw,38px) 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--soft)}
+dialog{width:min(520px,calc(100% - 24px));max-height:90vh;padding:23px;border:1px solid #ffffff35;border-radius:22px;background:#1a1b20;color:var(--text)}dialog::backdrop{background:#000a}.editor-top,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px}.editor-top h2{margin:0;letter-spacing:-.05em}.editor-note,.status{font-size:.84rem;color:var(--soft);line-height:1.5}.editor-note{margin:12px 0 20px}fieldset{margin:0 0 12px;padding:10px 12px 12px;border:1px solid var(--line);border-radius:12px}legend{padding:0 5px;font-size:.85rem;font-weight:750}fieldset label{display:block;font-size:.77rem;color:var(--soft);margin:4px 0 8px}fieldset label:last-child{margin-bottom:0}input,textarea{display:block;width:100%;margin-top:4px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#101114;color:var(--text);font-size:.95rem}textarea{resize:vertical}.actions{justify-content:flex-end;flex-wrap:wrap}.primary{background:#d5c5ff;color:#20182e;border-color:transparent}.primary:hover{background:#e7ddff}.status:empty{display:none}
+@media(max-width:610px){nav{display:none}.chapter{padding-inline:24px}.headline{font-size:clamp(2.2rem,10.3vw,4rem)}}@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.headline{transform:none!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="#top">나의 소개</a><nav aria-label="소개 목차"><a href="#nickname">닉네임</a><a href="#likes">좋아하는 것</a><a href="#skills">잘하는 것</a><a href="#wants">하고 싶은 것</a></nav><button type="button" class="pill" id="edit" hidden>내용 수정</button></div></header>
+<main>
+<section class="chapter" id="nickname" aria-labelledby="nickname-heading"><span class="index" aria-hidden="true">01 / 04</span><span class="tag" aria-hidden="true">NICKNAME</span><div class="body"><p class="label">닉네임</p><h1 class="headline" id="nickname-heading">도도 (DODO)</h1><p class="note">『수학도둑』의 도도를 닮았다고 해서 붙은 별명이다.</p></div><a class="next" href="#likes">좋아하는 것 ↓</a></section>
+<section class="chapter" id="likes" aria-labelledby="likes-heading"><span class="index" aria-hidden="true">02 / 04</span><span class="tag" aria-hidden="true">INTEREST</span><div class="body"><p class="label">좋아하는 것</p><h2 class="headline" id="likes-heading">나만의 시간</h2><p class="note">방구석에서 음악 듣기 · 혼자 영화관 가기 · 드럼 치기 · 투자 자산 포트폴리오 계획하기</p></div><a class="next" href="#skills">잘하는 것 ↓</a></section>
+<section class="chapter" id="skills" aria-labelledby="skills-heading"><span class="index" aria-hidden="true">03 / 04</span><span class="tag" aria-hidden="true">STRENGTH</span><div class="body"><p class="label">잘하는 것</p><h2 class="headline" id="skills-heading">지도와 역사</h2><p class="note">국기나 지도를 보고 나라 맞추기 · 브롤스타즈 · 세계사</p></div><a class="next" href="#wants">하고 싶은 것 ↓</a></section>
+<section class="chapter" id="wants" aria-labelledby="wants-heading"><span class="index" aria-hidden="true">04 / 04</span><span class="tag" aria-hidden="true">NEXT STEP</span><div class="body"><p class="label">하고 싶은 것</p><h2 class="headline" id="wants-heading">다음 도전</h2><p class="note">GTA 6 해 보기 · 인생 첫 근로소득 얻기 · 1년 동안 해외살이</p></div><a class="next" href="#top">처음으로 ↑</a></section>
+</main>
+<footer><span id="sample" hidden></span><span>나를 소개하는 네 가지</span></footer>
+<dialog id="editor" aria-labelledby="editor-title"><form id="form"><div class="editor-top"><h2 id="editor-title">내 소개 쓰기</h2><button type="button" id="close" class="pill">닫기</button></div><p class="editor-note">각 항목에 짧은 제목과 한 줄 설명을 넣어 보세요. 제목만 써도 됩니다.</p><div id="fields"></div><div class="actions"><button type="submit" class="pill">미리보기</button><button type="submit" id="save" class="pill primary">HTML 저장</button></div><p class="status" id="status" role="status"></p></form></dialog>
+<script>
+(() => {
+  const chapters = [...document.querySelectorAll('.chapter')];
+  const headings = chapters.map(section => section.querySelector('.headline'));
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let frame = 0;
+  let active;
+  function render() {
+    frame = 0;
+    const middle = innerHeight * 0.53;
+    const range = Math.max(1, innerHeight * 0.53);
+    let best = Infinity;
+    let next;
+    chapters.forEach((chapter, i) => {
+      const box = chapter.getBoundingClientRect();
+      const distance = Math.abs(box.top + box.height / 2 - middle);
+      const progress = Math.min(distance / range, 1);
+      const zoom = motion.matches ? 1 : 0.78 + 0.34 * (0.5 + 0.5 * Math.cos(Math.PI * progress));
+      headings[i].style.setProperty('--zoom', zoom.toFixed(3));
+      if (distance < best) { best = distance; next = chapter.id; }
+    });
+    if (next !== active) {
+      active = next;
+      document.querySelectorAll('nav a').forEach(link => {
+        if (link.hash === '#' + active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+  }
+  const schedule = () => { if (!frame) frame = requestAnimationFrame(render); };
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule);
+  if (motion.addEventListener) motion.addEventListener('change', schedule);
+  schedule();
+
+  const editor = document.querySelector('#editor');
+  const edit = document.querySelector('#edit');
+  const fields = document.querySelector('#fields');
+  const status = document.querySelector('#status');
+  const form = document.querySelector('#form');
+  const sample = document.querySelector('#sample');
+  const notes = chapters.map(section => section.querySelector('.note'));
+  const controls = chapters.map(section => {
+    const field = document.createElement('fieldset');
+    const legend = document.createElement('legend');
+    legend.textContent = section.querySelector('.label').textContent;
+    field.append(legend);
+    const make = (name, kind, limit) => {
+      const label = document.createElement('label');
+      label.textContent = name;
+      const control = document.createElement(kind);
+      control.maxLength = limit;
+      if (kind === 'input') control.required = true;
+      else control.rows = 2;
+      label.append(control);
+      field.append(label);
+      return control;
+    };
+    const pair = [make('큰 글씨', 'input', 26), make('한 줄 설명', 'textarea', 85)];
+    fields.append(field);
+    return pair;
+  });
+  edit.hidden = false;
+  edit.addEventListener('click', () => {
+    status.textContent = '';
+    controls.forEach(([title, note], i) => {
+      title.value = headings[i].textContent;
+      note.value = notes[i].textContent;
+    });
+    editor.showModal();
+  });
+  document.querySelector('#close').addEventListener('click', () => editor.close());
+  controls.forEach(([title]) => title.addEventListener('input', () => title.setCustomValidity('')));
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const invalid = controls.find(([title]) => !title.value.trim());
+    if (invalid) {
+      invalid[0].setCustomValidity('큰 글씨에 들어갈 제목을 입력해 주세요.');
+      invalid[0].reportValidity();
+      return;
+    }
+    controls.forEach(([title, note], i) => {
+      headings[i].textContent = title.value.trim();
+      notes[i].textContent = note.value.trim();
+      notes[i].hidden = !notes[i].textContent;
+    });
+    sample.hidden = true;
+    document.title = headings[0].textContent + '의 자기소개';
+    schedule();
+    if (event.submitter?.id !== 'save') { editor.close(); return; }
+    const copy = document.documentElement.cloneNode(true);
+    copy.querySelector('#editor').removeAttribute('open');
+    copy.querySelector('#fields').replaceChildren();
+    copy.querySelector('#status').replaceChildren();
+    copy.querySelector('#edit').hidden = true;
+    copy.querySelectorAll('.headline').forEach(heading => heading.removeAttribute('style'));
+    copy.querySelectorAll('nav a').forEach(link => link.removeAttribute('aria-current'));
+    const url = URL.createObjectURL(new Blob(['<!doctype html>\n' + copy.outerHTML], {type:'text/html;charset=utf-8'}));
+    const download = document.createElement('a');
+    download.href = url;
+    download.download = 'my-introduction.html';
+    document.body.append(download);
+    download.click();
+    download.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+    status.textContent = '다운로드한 HTML 파일에 수정한 내용이 들어 있습니다.';
+  });
+})();
+</script>
+</body>
+</html>
